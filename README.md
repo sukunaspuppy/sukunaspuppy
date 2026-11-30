@@ -7,5 +7,3 @@
 <p align="center"> ㅤ
 <p align="center"> ㅤ
   
-<p align="center"> <img width="200" height="150" alt="Screenshot 2026-10-26 145345" src="https://github.com/user-attachments/assets/b6ebd0e1-0633-463a-aa04-95c58167d287" />
-<p align="center"> awww so cuteee
